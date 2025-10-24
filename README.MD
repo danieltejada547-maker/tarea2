@@ -1,0 +1,3 @@
+ESTA  ES LA TAREA2 CALCULADORA  DE DANIEL TEJADA 
+
+{mi captura d pantalla} (FT TAREA2)
